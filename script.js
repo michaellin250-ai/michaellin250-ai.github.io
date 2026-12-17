@@ -20,6 +20,9 @@
     702, // Singapore
     704, // Vietnam
     764, // Thailand
+    620, // Portugal
+    724, // Spain
+    300, // Greece
   ]);
 
   // Human-readable names for the tooltip
@@ -29,6 +32,7 @@
     250: 'France', 826: 'United Kingdom', 276: 'Germany',
     380: 'Italy', 756: 'Switzerland', 344: 'Hong Kong',
     702: 'Singapore', 704: 'Vietnam', 764: 'Thailand',
+    620: 'Portugal', 724: 'Spain', 300: 'Greece',
   };
 
   const container = document.getElementById('mapContainer');
